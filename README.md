@@ -19,9 +19,6 @@ Then 2026 happened. LLMs took over CTF, and I retired from the AI slop era. 🤖
 
 ## 💼 Experience
 
-**Algorithm Intern · [Humanlaya](https://humanlaya.com/)**  
-Oct 2026–Present
-
 **Security Research Intern · [Moonshot AI](https://github.com/moonshotai)**  
 Mar 2026–Oct 2026 · Cybersecurity capabilities of open-source models
 
